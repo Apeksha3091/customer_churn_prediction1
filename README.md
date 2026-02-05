@@ -1,1 +1,1 @@
-# Predicting_purchasing_score
+# Customer_Churn_Prediction
